@@ -106,7 +106,8 @@ Research tools built around search intent rather than keyword stuffing.
 - Affinity Categories
 - Local Map Pack analysis
 - Competitor comparisons
-
+  
+![Market Intelligence](docs/screenshots/market-intelligence-lab.png)
 ---
 
 ## Premium SEO Auditor
@@ -134,7 +135,8 @@ A central place for creating content.
 - Website copy
 - Markdown exports
 - Content calendar
-
+  
+![Copywriter](docs/screenshots/content-planner.png)
 ---
 
 ## Client CRM
