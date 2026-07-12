@@ -1,3 +1,5 @@
+<img width="2334" height="966" alt="image" src="https://github.com/user-attachments/assets/e8c88ee7-36ec-4ea0-91fe-37e212df5727" />
+
 <div align="center">
 
 # 🛡️ Empower Command Centre
