@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🛡️ Empower Command Centre
+# Empower Command Centre
 
 ### Internal Business Intelligence Platform
 
@@ -12,6 +12,8 @@
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-v4-06B6D4?logo=tailwindcss)](https://tailwindcss.com/)
 [![Status](https://img.shields.io/badge/Status-Internal-success)]()
 [![Version](https://img.shields.io/badge/Version-v3.6.0-blue)]()
+![Views](https://github-tracker-blush.vercel.app/api/badge/empower-command-centre)
+![Clones](https://github-tracker-blush.vercel.app/api/badge/empower-command-centre?metric=clones)
 
 </div>
 
